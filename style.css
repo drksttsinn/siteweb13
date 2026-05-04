@@ -1,0 +1,68 @@
+body {
+    background-color: #f4fcf9;
+    color: #2b2b2b;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    background-color: #11221f;
+    border-bottom: 3px solid #7FFFD4;
+}
+
+.menu .navbar-brand, 
+.menu .nav-link {
+    color: #ffffff;
+}
+
+.menu .nav-link:hover {
+    color: #7FFFD4;
+}
+
+.carousel-item {
+    height: 450px;
+    background-color: #333;
+}
+
+.carousel-item img {
+    object-fit: cover;
+    height: 100%;
+    opacity: 0.7;
+}
+
+.karta {
+    background-color: #ffffff;
+    border: none;
+    border-top: 4px solid #7FFFD4;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+}
+
+.karta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(127, 255, 212, 0.3);
+}
+
+.karta img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.knopka {
+    background-color: #7FFFD4;
+    color: #11221f;
+    border: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.knopka:hover {
+    background-color: #45bfa3;
+    color: #ffffff;
+}
+
+.podval {
+    background-color: #11221f;
+    color: #ffffff;
+    border-top: 4px solid #7FFFD4;
+}
